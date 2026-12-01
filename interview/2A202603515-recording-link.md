@@ -1,10 +1,8 @@
 # Link bản ghi âm phỏng vấn — Vũ Quốc Đạt (`2A202603515`)
 
-> *Ghi chú: Nếu nộp trực tiếp file âm thanh/video (`interview/2A202603515-recording.m4a`, `.mp3` hoặc `.mp4`), có thể xoá file `-recording-link.md` này.*
-
 - **Interviewer:** Vũ Quốc Đạt (`2A202603515`)
 - **Mã người tham gia:** `P02`
 - **Xác nhận sự đồng ý (Consent):** Đã thông báo rõ mục đích ghi âm phục vụ bài học và được sự đồng ý của người tham gia trước khi bấm ghi.
-- **Thời lượng:** `[... phút ... giây]`
+- **Thời lượng:** `[5 phút 15 giây]`
 - **Link bản ghi (mở quyền xem cho Giảng viên/TA, KHÔNG để công khai):**
-  - `[Dán link Drive/OneDrive tại đây]`
+  - https://drive.google.com/drive/u/0/folders/1r8MbK8IW2xjo8OWDqnyFHY9X8BMEfg_o
